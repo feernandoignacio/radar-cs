@@ -10,7 +10,7 @@ Built to solve a real problem: the official dashboard only lists the batch and t
 
 ## Features
 
-- **Monthly goal** (50% of meetings done) with live progress and a forecast (done + scheduled)
+- **Monthly goal** (44% of meetings done) with live progress and a forecast (done + scheduled)
 - **Five client statuses** with colors, filters and inline status change
 - **Spreadsheet import**: drop the 3 work files (CSV or Excel), the app detects each one by its columns and merges them by company name
 - **Contacts per company**: all emails without duplicates, company phone or "Telefone não encontrado", plus manual contact name and WhatsApp

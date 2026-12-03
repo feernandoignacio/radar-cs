@@ -1,8 +1,10 @@
 import { STATUS_ORDER } from '../status.ts';
 import type { Client, Status } from '../types.ts';
 
-// Meta: 50% do lote com reunião realizada
-export const GOAL_RATE = 0.5;
+// Meta: 44% do lote com reunião realizada (mudou em dez/2026, antes era 50%).
+// Para mudar a meta, é só trocar este número: o resto da tela acompanha.
+export const GOAL_RATE = 0.44;
+export const GOAL_PERCENT = Math.round(GOAL_RATE * 100);
 
 export type Summary = {
   // Total que conta para a meta (sem os "Em análise")
