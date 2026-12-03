@@ -2,7 +2,7 @@
 
 Called Radar CS until December 2026. Hesed is the Hebrew word for faithful care, the loyalty that stays.
 
-**Live:** https://radar-cs-delta.vercel.app
+**Live:** https://hesed-cs.vercel.app
 
 Dashboard for Customer Success Managers to track the monthly batch of priority clients: who still needs contact, who has a meeting scheduled, and how close the month's goal is.
 
