@@ -1,5 +1,5 @@
 import { STATUS_INFO } from '../status.ts';
-import { percent, type Summary } from '../utils/summary.ts';
+import { GOAL_PERCENT, percent, type Summary } from '../utils/summary.ts';
 import './GoalCard.css';
 
 type GoalCardProps = {
@@ -20,7 +20,7 @@ export function GoalCard({ summary }: GoalCardProps) {
     >
       <div className="goal-top">
         <h2 id="goal-title" className="goal-title">
-          Meta do mês: 50% de reuniões realizadas
+          Meta do mês: {GOAL_PERCENT}% de reuniões realizadas
         </h2>
         <span className="goal-note">
           Atualiza na hora · no sistema oficial leva 24h
@@ -38,14 +38,14 @@ export function GoalCard({ summary }: GoalCardProps) {
       <div
         className="goal-bar"
         role="img"
-        aria-label={`${donePercent}% realizadas, ${scheduledPercent}% agendadas, meta de 50%`}
+        aria-label={`${donePercent}% realizadas, ${scheduledPercent}% agendadas, meta de ${GOAL_PERCENT}%`}
       >
         <div className="goal-bar-done" style={{ width: `${donePercent}%` }} />
         <div
           className="goal-bar-scheduled"
           style={{ left: `${donePercent}%`, width: `${scheduledPercent}%` }}
         />
-        <div className="goal-bar-target" />
+        <div className="goal-bar-target" style={{ left: `${GOAL_PERCENT}%` }} />
       </div>
 
       <div className="goal-legend">

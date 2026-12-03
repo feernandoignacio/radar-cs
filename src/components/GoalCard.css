@@ -83,7 +83,7 @@
 .goal-bar-target {
   position: absolute;
   top: -6px;
-  left: 50%;
+  /* left vem do GoalCard.tsx, na porcentagem da meta */
   width: 2px;
   height: 26px;
   background: var(--text);
