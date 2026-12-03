@@ -114,7 +114,7 @@ export function AuthForm({ onLogin }: AuthFormProps) {
 
       {!isRegister && showHelp && (
         <p className="auth-help">
-          Fale com quem administra o Radar no seu time para criar uma senha
+          Fale com quem administra o Hesed no seu time para criar uma senha
           nova.
         </p>
       )}

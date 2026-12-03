@@ -1,4 +1,6 @@
-# Radar CS
+# Hesed
+
+Called Radar CS until December 2026. Hesed is the Hebrew word for faithful care, the loyalty that stays.
 
 **Live:** https://radar-cs-delta.vercel.app
 

@@ -45,7 +45,7 @@ export function Header({
         {/* Logo e nome lado a lado, como uma marca só */}
         <div className="header-lockup">
           <BrandLogo className="header-logo" />
-          <h1 className="header-title">Radar CS</h1>
+          <h1 className="header-title">Hesed</h1>
           {IS_TEST_SITE && (
             <span className="header-test-tag">Versão de teste</span>
           )}

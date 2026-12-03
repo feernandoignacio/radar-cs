@@ -99,7 +99,7 @@ export function ProfilePicker({
         <div className="picker-brand">
           <div className="picker-lockup">
             <BrandLogo className="picker-logo" />
-            <span>Radar CS</span>
+            <span>Hesed</span>
           </div>
           <p>Painel de Customer Success</p>
         </div>
@@ -156,14 +156,13 @@ export function ProfilePicker({
                         />
                       ) : (
                         <>
-                          {/* Anéis de radar no canto, como desenho do avatar */}
+                          {/* Arcos do logo no canto, como desenho do avatar */}
                           <svg
                             className="picker-avatar-rings"
                             viewBox="0 0 100 100"
                           >
-                            <circle cx="100" cy="100" r="30" />
-                            <circle cx="100" cy="100" r="52" />
-                            <circle cx="100" cy="100" r="74" />
+                            <path d="M62 104 V86 A20 20 0 0 1 102 86 V104" />
+                            <path d="M42 104 V82 A40 40 0 0 1 122 82 V104" />
                           </svg>
                           <span className="picker-avatar-initials">
                             {card.initials}
