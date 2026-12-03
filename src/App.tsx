@@ -152,7 +152,7 @@ function App() {
     if (!phone) return;
     const text = fillTemplate(settings.template, client, settings);
     // Nome fixo da janela: reaproveita a mesma aba do WhatsApp
-    window.open(whatsappUrl(phone, text), 'radar-cs-whatsapp');
+    window.open(whatsappUrl(phone, text), 'hesed-whatsapp');
 
     // Quem ainda não tinha sido procurado passa para "Tentou, sem sucesso"
     setClients((prev) =>
@@ -223,7 +223,7 @@ function App() {
       await new Promise((resolve) =>
         requestAnimationFrame(() => requestAnimationFrame(resolve)),
       );
-      await exportPdf(pageRef.current, `radar-cs-${monthSlug()}.pdf`);
+      await exportPdf(pageRef.current, `hesed-${monthSlug()}.pdf`);
     } finally {
       setSearch(previousSearch);
       setFilter(previousFilter);
@@ -436,7 +436,9 @@ function App() {
             <MessageEditor
               settings={settings}
               // Prévia com os dados do primeiro selecionado; sem seleção, um exemplo
-              previewClient={clients.find((client) => selectedIds.has(client.id))}
+              previewClient={clients.find((client) =>
+                selectedIds.has(client.id),
+              )}
               onChange={handleSettingsChange}
             />
           </aside>
@@ -616,9 +618,7 @@ function App() {
         )}
       </div>
       <SiteFooter />
-      {confetti && (
-        <Celebration confetti={confetti} onDone={endCelebration} />
-      )}
+      {confetti && <Celebration confetti={confetti} onDone={endCelebration} />}
     </div>
   );
 }

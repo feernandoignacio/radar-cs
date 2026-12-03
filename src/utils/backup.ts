@@ -33,23 +33,23 @@ export function downloadBackup() {
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
-  link.download = `radar-cs-backup-${backup.exportedAt.slice(0, 10)}.json`;
+  link.download = `hesed-backup-${backup.exportedAt.slice(0, 10)}.json`;
   link.click();
   URL.revokeObjectURL(url);
 }
 
-// Lê o arquivo escolhido e confere se é mesmo um backup do Radar CS
+// Lê o arquivo escolhido e confere se é mesmo um backup do Hesed
 export async function readBackup(file: File): Promise<BackupInfo> {
   let parsed: unknown;
   try {
     parsed = JSON.parse(await file.text());
   } catch {
-    throw new Error('Esse arquivo não é um backup do Radar CS.');
+    throw new Error('Esse arquivo não é um backup do Hesed.');
   }
 
   const backup = parsed as Partial<BackupFile>;
   if (backup?.app !== 'radar-cs' || typeof backup.data !== 'object') {
-    throw new Error('Esse arquivo não é um backup do Radar CS.');
+    throw new Error('Esse arquivo não é um backup do Hesed.');
   }
 
   const rawBatch = backup.data?.[ALL_KEYS[0]];
